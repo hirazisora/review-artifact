@@ -1,0 +1,6 @@
+[
+{"id":"mv-v01","product":"MV 全編","label":"v01","type":"video","file":"video/v01.mp4","source":"output/example_v01_preview.mp4","fps":24,"offset":0},
+{"id":"cover-a","product":"表紙","label":"A案","type":"image","file":"img/cover-a.png"},
+{"id":"doc-p1","label":"企画書 p.1","type":"image","file":"img/doc-p1.png","source":"docs/plan.pdf#page=1","group":"企画書.pdf"},
+{"id":"mv-v02","product":"MV 全編","label":"v02","type":"video","file":"video/v02.mp4","source":"output/example_v02_preview.mp4","fps":24,"offset":0}
+]
